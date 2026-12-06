@@ -60,6 +60,13 @@ add_subdirectory(
   "${CMAKE_BINARY_DIR}/aeros-build"
 )
 
+# AN: Aero-S regression tests require Python 2.
+get_property(AEROS_TESTS DIRECTORY "${PROJECT_SOURCE_DIR}/src/solvers/aeros"
+  PROPERTY TESTS)
+set_tests_properties(${AEROS_TESTS}
+  DIRECTORY "${PROJECT_SOURCE_DIR}/src/solvers/aeros"
+  PROPERTIES DISABLED TRUE)
+
 # -----------------------------------------------------------------------------
 # Change output directory and install target 
 # -----------------------------------------------------------------------------
