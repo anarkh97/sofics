@@ -60,7 +60,6 @@ responses
   objective_function_scale_types 'value'
   objective_function_scales 6.0
   nonlinear_inequality_constraints = 2 
-  nonlinear_inequality_upper_bounds 5.0e8 0.76
   nonlinear_inequality_upper_bounds 0.625 1.0
   nonlinear_inequality_scale_type 'value'
   nonlinear_inequality_scales 8.0e8 0.76
